@@ -1,0 +1,1 @@
+var e=new URL(`Roboto-Bold-lEddQvBh.ttf`,import.meta.url).href;export{e as default};
